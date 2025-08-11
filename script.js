@@ -74,11 +74,11 @@ alert('Hello' + ' ' + 'World');
 
 // // //Question #13
 
-// let number = prompt("Enter a number:");
+ let number = prompt("Enter a number:");
 
-// if (number % 2 === 0) {
-//   alert("Even number");
-// }
+ if (number % 2 === 0) {
+   alert("Even number");
+ }
 
 // // //Question #14
 var city = prompt("Where do you live?")
@@ -96,3 +96,4 @@ if (marks >= 50) {
 } else {
     alert("Better luck next time");
 }
+
